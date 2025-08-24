@@ -118,7 +118,7 @@ for (let a = 2; a <= 10; a += 2) {
 
 let k = 0, i = 0;
 while (k < 3) {
-    alert(`number ${i}!`);
+    alert(`number ${k}!`);
     k++;
 }
 
@@ -164,3 +164,77 @@ for (let i = 2; i < 21; i++) {
         alert("asal sayılar: " + i);
     }
 }
+
+
+
+//fonksiyonlar
+
+function mesajGoster(){
+    alert("merhaba millet!");
+}
+
+mesajGoster();
+
+function mesajiGoster(gonderen, metin = "metin gönderilmedi") {
+  alert(gonderen + ": " + metin );
+}
+
+
+// hatırlayalım : //let girisIzni = (yas > 18) ? true : false;
+
+
+mesajiGoster("Mahmut"); // Mahmut: metin gönderilmedi
+
+function yasKontrolu(yas){
+    let cevap = yas>18 ?  true : alert("ebeveynlerin izin verdi mi?");
+    return cevap;
+}
+
+
+function yasKontroluu(yas){
+      return (yas > 18) || alert('Ebeveynlerin izin verdi mi?');
+}
+
+function min(a,b){
+    return a>b ? b:a;
+}
+
+alert(min(2,5));
+alert(min(3,-1));
+alert(min(1,1));
+
+// üs alma
+
+x = prompt("x giriniz: "); //daha önceden tanımlamıştık x'i
+let n =prompt("n giriniz: "); 
+
+function usAl(x,n){
+    return Math.pow(x,n);
+}
+
+alert(usAl(x,n));
+
+//let func = function(arg1, arg2, ...argN) {
+//  return ifade;
+//}
+
+// let func = (arg1, arg2, ...argN) => ifade
+
+
+let topla = (a, b) => a + b;
+
+/*let topla = function(a, b) {
+  return a + b;
+};*/
+
+let ikiKati = n => n * 2;
+
+let selamVer = () => alert("Merhaba!"); //değer yok
+
+let yas = prompt("Kaç Yaşındasın?", 18);
+
+let merhaba = (yas < 18) ?
+  () => alert('Merhaba') :
+  () => alert("Merhabalar!");
+
+merhaba();
